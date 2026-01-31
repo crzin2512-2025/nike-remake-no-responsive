@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.container{
+    display: flex;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.header_title{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+.logo img{
+    height: 2.5em;
+    width: auto;
+    margin-left: 20px;
+}
+
+#list_menu{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+#list_menu li a{
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+    font-weight: 700;
+}
+
+/*================banner=============*/
+
+#banner{
+    display: flex;
+    flex-direction: row;
+    background-image: url("../img/tenis_banner.png");
+    background-repeat: no-repeat;
+    background-size: 41%;
+    background-position: right top;
+
+}
+.banner_headline{
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+    margin-top: 7em;
+}
+.banner_headline h1{
+    font-size: 4em;
+}
+.banner_headline h2{
+    color: rgb(51, 51, 51);
+    font-size: 18px;
+    margin-left: 12px;
+}
+
+
+/*=================waning===============*/
+
+.warning img{
+    height: 5em;
+    width: auto;
+}
+#war{
+    margin-top: 2em
+}
+
+.warning{
+    width: 100%;
+    height: 10em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin-bottom:10em ;
+}
+.icon1, 
+.icon2, 
+.icon3{
+    display: flex;
+    justify-content: center;
+    margin-top: 8em;
+}
+
+.title_warning1 p,
+.title_warning2 p,
+.title_warning3 p{
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.desc_warning1 p,
+.desc_warning2 p,
+.desc_warning3 p{
+    margin-left:2em;
+    margin-right:3em;
+    margin-top:20px ;
+    line-height: 1.8em;
+    height: 10em;
+    font-weight: 500;
+
+}
+
+/*=====================nav shoes================================*/
+
+#sec_nav{
+    background-color: rgb(233, 233, 233);
+}
+.nav_tenis{
+    margin-top: 5em;
+    margin-bottom: 5em;
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;   
+    flex: 1;
+}
+
+.tenis_1,
+.tenis_2,
+.tenis_3,
+.tenis_4{
+    background-color: rgb(212, 212, 212);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    line-height: 19px;
+    width: 17em;
+    height: 60vh;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px rgb(150, 150, 150);
+}
+
+.tenis_1:hover{
+    width: 18em;
+    height: 65vh;
+    transition: 0.2s linear;
+}
+.tenis_2:hover{
+    width: 18em;
+    height: 65vh;
+    transition: 0.2s linear;
+}
+.tenis_3:hover{
+    width: 18em;
+    height: 65vh;
+    transition: 0.2s linear;
+}
+.tenis_4:hover{
+    width: 18em;
+    height: 65vh;
+    transition: 0.2s linear;
+}
+.img_tenis img{
+    height: 5em;
+    width: auto;
+    margin-top: 1em;
+}
+.offer_tenis{
+    background-color: rgb(255, 166, 0);
+    padding: 4px;
+    border-radius: 10px;
+}
+.img_tenis{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.title_shoes{
+    font-weight: 500;
+    margin-top: 1em;
+}
+
+.desc_tenis p{
+    font-size: 10px;
+    max-width: 23em;
+    margin-left: 2em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.nav_tenis button{
+    margin-top: 0.5em;
+    height: 2em;
+    width: 6em;
+    border-radius: 9px;
+    border: 1px solid gray;
+    background-color: rgb(240, 240, 240);
+}
+
+/*===================footer====================*/
+
+footer{
+    background-color:rgb(20, 20, 20);
+    height: 100%;
+}
+.encontre_loja_nike p,
+.ajuda p,
+.sobre_nike p{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+.encontre_loja_nike,
+.ajuda,
+.sobre_nike{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2em;
+    line-height: 1.3em;
+}
+.cred{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    height: 15em;
+}
+.desc_cred a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+.desc_cred{
+    margin-top: 1em;
+    text-align: center;
+}
+
+.copy{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 5em;
+    width: 100%;
+    border-top: 1px solid rgb(68, 68, 68);
+}
+
+.copy_text{
+    display: flex;
+}
+.copy_text a{
+    display: flex;
+    flex-direction: row;
+    justify-content:center ;
+    align-items: center;
+    text-decoration: none;
+    font-size: 12px;
+    color: rgb(99, 99, 99);
+}
